@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8808:8808"
+    volumes:
+      - ./db:/app/db
+    restart: always
